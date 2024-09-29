@@ -1,0 +1,4 @@
+- *Compuertas Lógicas*. (s/f). [Com.mx](http://com.mx/). Recuperado el 29 de septiembre de 2024, de https://www.logicbus.com.mx/compuertas-logicas
+- *2.4 physical addressing – autonomy*. (s/f). [Autonomylogic.com](http://autonomylogic.com/). Recuperado el 29 de septiembre de 2024, de https://autonomylogic.com/docs/2-4-physical-addressing/
+- Velásquez, M. [@mavemo05]. (s/f). *Programando ArduinoMega con OpenPLC*. Youtube. Recuperado el 29 de septiembre de 2024, de https://www.youtube.com/watch?app=desktop&v=Dcz-Ez8Xn-c&ab_channel=MauricioVel%C3%A1squez
+- Zurco, E. P. [@elprofezurco]. (s/f). *⚡ OpenPLC Cap_07 micro PLC ladder con Arduino UNO, Nano, Leonardo, MEGA, Arranque Estrella Triangulo*. Youtube. Recuperado el 29 de septiembre de 2024, de https://www.youtube.com/watch?app=desktop&v=YxLJrnvcTac&ab_channel=ElProfeZurco
