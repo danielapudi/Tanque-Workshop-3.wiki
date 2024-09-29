@@ -18,26 +18,33 @@ De esta forma se obtuvo la simulación donde se observan las alertas descritas e
 
 ## H2: Nivel bajo
 ![image](https://github.com/user-attachments/assets/85775f2e-130f-47f2-8a89-8056b81151c6)
+> _H2 Nivel bajo_
 
 ## H3: Nivel alto
 ![image](https://github.com/user-attachments/assets/54cdc587-6275-4c47-ae87-c52890cfb892)
+> _H3 Nivel alto_
 
 ## H4: Tanque vacío
 ![image](https://github.com/user-attachments/assets/eac0a651-5c97-4770-a08b-3b9549ff3b14)
+> _H4 Tanque vacío_
 
 ## H5: Error
 
 ###Error 1
 ![image](https://github.com/user-attachments/assets/0ff4ecd2-7154-4eef-abd2-b8717e761c06)
+> _H5 Error 1_
 
 ### Error 2
 ![image](https://github.com/user-attachments/assets/8cfcde17-9e88-4250-bc40-32475ae8412c)
+> _H5 Error 2_
 
 ### Error 3
 ![image](https://github.com/user-attachments/assets/0cf29088-11e7-4d67-84ee-e240dc39f785)
+> _H5 Error 3_
 
 ### Error 4
 ![image](https://github.com/user-attachments/assets/c7db634e-e16b-4bea-81e3-95f53aaffe51)
+> _H5 Error 4_
 
 
 
