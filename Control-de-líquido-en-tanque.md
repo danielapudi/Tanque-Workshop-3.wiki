@@ -9,3 +9,4 @@ Tarea 2: Validación de la Solución con OPENPLC y Equipos Reales
 Una vez completada la simulación, se validará la solución conectándola a equipos reales a través de OPENPLC. En esta fase, se probará el funcionamiento del sistema.
 
 ## Realizado por: Daniela Puerto Diaz
+[Video explicativo](https://youtu.be/WvC_gHdFEgg)
