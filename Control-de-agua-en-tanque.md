@@ -7,11 +7,3 @@ En esta primera etapa, se diseñará e implementará una HMI que simule el proce
 **Tarea 2: Validación de la Solución con OPENPLC y Equipos Reales**
 
 Una vez completada la simulación, se validará la solución conectándola a equipos reales a través de OPENPLC. En esta fase, se probará el funcionamiento del sistema.
-
-**Tarea 3: Reporte Documentado (Formato Wiki)**
-
-Para finalizar, se elaborará un informe detallado en formato Wiki que incluya los diagramas de lógica, esquemas de circuitos y una explicación exhaustiva del proceso de implementación y pruebas.
-
-**Tarea 4: Demostración en Video**
-
-Finalmente, se presentará una demostración en video. en la cual se exhibirá el funcionamiento del sistema implementado, mostrando el monitoreo del tanque a través de la HMI en CODESYS y la validación en OPENPLC con hardware real.
